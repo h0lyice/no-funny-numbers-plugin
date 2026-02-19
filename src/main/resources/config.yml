@@ -1,0 +1,4 @@
+trigger-message: "67"
+mute-time: "30m"
+command-template: "tempmute %player% %time%"
+cancel-chat: false
