@@ -1,0 +1,1 @@
+# no-funny-numbers-plugin
